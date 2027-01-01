@@ -5,7 +5,7 @@
    自動生成されています。手で編集しても次回の同期で
    上書きされるのでご注意ください。
 
-   最終更新: 2026-12-28 00:26 UTC
+   最終更新: 2027-01-01 01:45 UTC
    ========================================================= */
 
 window.INSTAGRAM_FEED = {
@@ -14,6 +14,12 @@ window.INSTAGRAM_FEED = {
   username: "fratt2370313",
 
   items: [
+    {
+      image:   "assets/img/insta/ig-17962371318292289.jpg",
+      link:    "https://www.instagram.com/reel/Dhnq6jfvNRf/",
+      caption: "",
+      date:    "2026-12-31"
+    },
     {
       image:   "assets/img/insta/ig-18154503646565816.jpg",
       link:    "https://www.instagram.com/p/DhdCzUPDwNZ/",
@@ -61,12 +67,6 @@ window.INSTAGRAM_FEED = {
       link:    "https://www.instagram.com/p/DfO1rLlj65N/",
       caption: "🌿",
       date:    "2026-11-02"
-    },
-    {
-      image:   "assets/img/insta/ig-18155778361569015.jpg",
-      link:    "https://www.instagram.com/p/De9QxuJPNT9/",
-      caption: "🌿",
-      date:    "2026-10-26"
     }
   ]
 };
